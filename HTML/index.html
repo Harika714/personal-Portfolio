@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+  <!-- Home Section -->
+  <div id="sectionHome">
+    <div class="bg-container d-flex flex-column justify-content-end">
+      <div class="portfolio-card">
+        <h1 class="main-heading">Hi, I'm Harika 👋</h1>
+        <p class="paragraph">Aspiring Web Developer | Building projects with HTML, CSS..</p>
+        <button class="button" onclick="display('sectionProjects')">View My Work</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Projects Section -->
+  <div id="sectionProjects" style="display:none;">
+    <div class="projects-bg-container">
+      <h1 class="projects-heading">About Me..</h1>
+
+      <!-- Portfolio Project -->
+      <div class="project-card-container d-flex flex-row" onclick="display('sectionPortfolioDetailedView')">
+        <div>
+          <h1 class="project-card-heading">Full Stack developer.</h1>
+          <p class="project-card-description">
+            About Me
+            Hi, I’m Harika,My goal is to combine creativity with technical skills to make impactful contributions through my projects.
+          </p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+          class="project-card-image"/>
+      </div>
+
+      <!-- Skills Project -->
+      <div class="project-card-container d-flex flex-row" onclick="display('sectionSkillsDetailedView')">
+        <div>
+          <h1 class="project-card-heading">Skills</h1>
+          <p class="project-card-description">
+            I am skilled in HTML, CSS,C, and Python, with a foundational understanding of databases.
+          </p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png"
+          class="project-card-image"/>
+      </div>
+
+      <!-- Projects details -->
+      <div class="project-card-container d-flex flex-row" onclick="display('sectionProjectDetailedView')">
+        <div>
+          <h1 class="project-card-heading">Mini projects</h1>
+          <p class="project-card-description">
+            <ol>
+            <p> Building Web pages by using HTML and CSS</p>
+          </ol>
+          </p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055644.png"
+          class="project-card-image"/>
+      </div>
+
+      <!-- Contact me Project -->
+      <div class="project-card-container d-flex flex-row" onclick="display('sectionContactDetailedView')">
+        <div>
+          <h1 class="project-card-heading">contact me</h1>
+          <p class="project-card-description">
+            <ol>
+            <p>linkedin:harika ponnmaneni</p>
+            </ol>
+          </p>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2983/2983789.png"
+          class="project-card-image"/>
+      </div>
+
+      <button class="btn btn-dark" onclick="display('sectionHome')">Back</button>
+    </div>
+  </div>
+
+  <!-- Portfolio Detailed View -->
+  <div id="sectionPortfolioDetailedView" style="display:none;">
+    <div class="detailed-view-bg-container">
+      <h1 class="detailed-view-heading">About me Details</h1>
+      <div class="detailed-view-card-container">
+        <div class="detailed-view-card-text-container">
+          <h1 class="detailed-view-card-heading">Personal information</h1>
+          <p class="detailed-view-card-description">
+            Hi, I’m Harika, a passionate and curious B.Tech second-year student at Raghu Engineering College. I have a strong academic foundation, having completed my intermediate at Sri chaitanya College with 96.5% and my schooling at Andhra Pradesh Residential School for Girls with 90.33%.
+            I love exploring new technologies, learning continuously, and applying my knowledge to practical projects. I am eager to take on challenges that help me grow as a developer and build meaningful solutions. My goal is to combine creativity with technical skills to make impactful contributions through my projects.
+          </p>
+        </div>
+      </div>
+      <button class="btn btn-dark" onclick="display('sectionProjects')">Back</button>
+    </div>
+  </div>
+
+  <!-- Skills Detailed View -->
+  <div id="sectionSkillsDetailedView" style="display:none;">
+    <div class="detailed-view-bg-container">
+      <h1 class="detailed-view-heading">Skills Details</h1>
+      <div class="detailed-view-card-container">
+        <div class="detailed-view-card-text-container">
+          <h1 class="detailed-view-card-heading"></h1>
+          <p class="detailed-view-card-description">
+           I am skilled in HTML, CSS, and Python,bascis of databases.I have experience in building responsive and visually appealing web pages. I am a quick learner, able to adapt to new technologies and frameworks efficiently, and possess strong communication skills, which allow me to present ideas clearly and collaborate effectively on projects
+          </p>
+          <ol>
+            <li>HTML for layout</li>
+            <li>CSS for visuals</li>
+            <li>Bootstrap for carousel and responsiveness</li>
+          </ol>
+        </div>
+      </div>
+      <button class="btn btn-dark" onclick="display('sectionProjects')">Back</button>
+    </div>
+  </div>
+  <!-- Project Details -->
+  <div id="sectionProjectDetailedView" style="display:none;">
+    <div class="detailed-view-bg-container">
+      <h1 class="detailed-view-heading">Mini Projects</h1>
+      <div class="detailed-view-card-container">
+        <div class="detailed-view-card-text-container">
+          <h1 class="detailed-view-card-heading"></h1>
+          <p class="detailed-view-card-description">
+            HTML & CSS: Build a personal webpage, landing page, or a mock website.
+            Python: Simple scripts like a calculator, to-do list, or data processing script.
+          </p>
+        </div>
+      </div>
+      <button class="btn btn-dark" onclick="display('sectionProjects')">Back</button>
+    </div>
+  </div>
+  <!-- Contact me -->
+  <div id="sectionContactDetailedView" style="display:none;">
+    <div class="detailed-view-bg-container">
+      <h1 class="detailed-view-heading">Contact me</h1>
+      <div class="detailed-view-card-container">
+        <div class="detailed-view-card-text-container">
+          <h1 class="detailed-view-card-heading"></h1>
+          <p class="detailed-view-card-description">
+           <ol>
+            <li>contact form: Harika</li>
+            <li>mail:harikaponnamaneni@gmail.com</li>
+            <li>phonenumber:9502988904</li>
+            <li>linkedin:harika ponnmaneni</li>
+            </ol>
+          </p>
+        </div>
+      </div>
+      <button class="btn btn-dark" onclick="display('sectionProjects')">Back</button>
+    </div>
+  </div>
+  <script>
+    function display(sectionId) {
+      document.querySelectorAll("div[id^='section']").forEach(sec => sec.style.display = "none");
+      document.getElementById(sectionId).style.display = "block";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Background */
+.bg-container {
+  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.main-heading {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.paragraph {
+  font-size: 3 rem;
+  color:white;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Projects Section */
+.projects-bg-container {
+  padding: 20px;
+}
+
+.projects-heading {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.project-card-container {
+  background: #f1f1f1;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.project-card-heading {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.project-card-description {
+  font-size: 1rem;
+}
+
+.project-card-image {
+  width: 100px;
+  height: auto;
+}
+
+/* Detailed View */
+.detailed-view-bg-container {
+  padding: 20px;
+}
+
+.detailed-view-heading {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.detailed-view-card-heading {
+  font-size: 1.5rem;
+}
+
+.detailed-view-card-description {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.btn-dark {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
